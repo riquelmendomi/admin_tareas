@@ -1,0 +1,36 @@
+body { 
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; 
+}
+
+.notion-card {
+  border: 1px solid #ececec;
+  border-radius: 14px;
+  box-shadow: 0 1px 0 rgba(0,0,0,0.02);
+}
+
+hr {
+  opacity: 0.08;
+}
+
+.task-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ddd;
+  flex: 0 0 auto;
+  font-size: 12px;
+  line-height: 1;
+}
+
+.task-todo {
+  background: #fff;
+}
+
+.task-done {
+  background: #eaf7ee;
+  border-color: #cfe9d6;
+  color: #1a7f37;
+}
